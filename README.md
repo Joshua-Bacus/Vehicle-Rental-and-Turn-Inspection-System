@@ -1,4 +1,4 @@
-# ValRent System
+# ValoRent System
 
 A vehicle rental management system designed to make vehicle reservations and rental transactions easier to manage. ValRent provides an organized platform for managing vehicles, customers, rental agreements, and rental records.
 
